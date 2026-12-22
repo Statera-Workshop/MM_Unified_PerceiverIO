@@ -1,0 +1,17 @@
+{
+ "name": "mm_perceiver_io",
+ "group": "MM_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "test mAP (RGB-D)",
+ "value": 0.703,
+ "chance": 0.4317,
+ "first10_loss": 0.56965,
+ "last10_loss": 0.29371,
+ "gpu_h": 0.008,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 13:37",
+ "notes": "Perceiver IO (Jaegle et al. 2022): 64 x 128 latent array, cross-attention to RGB and depth patch tokens (8 x 8, Fourier position features, modality embedding), 4 latent self-attention layers, a query cross-attention decoder for the 3 outputs; 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; seed 777"
+}
